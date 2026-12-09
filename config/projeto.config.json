@@ -1,0 +1,36 @@
+{
+  "diretorioRaiz": "/home/felipe/VSCode/Projeto_02_EditorVideoRedesSociais",
+  "ffmpegPath": "/usr/bin/ffmpeg",
+  "whisperDevice": "cpu",
+  "modeloWhisper": "small",
+  "entrada": {
+    "urlReferencia": null,
+    "videoBruto": "Bruto/WhatsApp Video 2026-12-03 at 14.03.01.mp4"
+  },
+  "identidadeVisual": {
+    "paletaCores": {
+      "primaria": "#FFFFFF",
+      "destaque": "#FFD700",
+      "fundo": "#000000"
+    },
+    "nomeDaFonte": "Montserrat",
+    "legendas": {
+      "tamanhoFontePx": 35,
+      "pesoFonte": 700,
+      "opacidadeFundo": 0.5
+    }
+  },
+  "diretorios": {
+    "referencias": "Referencias",
+    "transcricoes": "Transcricoes",
+    "temporarios": "Temp",
+    "saida": "Output/9x16",
+    "arquivoFinal": "reel_final.mp4"
+  },
+  "formatacao": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "loudnessAlvoLufs": -14
+  }
+}

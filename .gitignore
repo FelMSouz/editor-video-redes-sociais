@@ -1,0 +1,16 @@
+.env
+node_modules/
+dist/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.py[cod]
+Bruto/*
+!Bruto/.gitkeep
+Referencias/*
+!Referencias/.gitkeep
+Transcricoes/*
+!Transcricoes/.gitkeep
+Temp/*
+!Temp/.gitkeep
+Output/

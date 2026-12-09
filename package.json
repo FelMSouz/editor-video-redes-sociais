@@ -1,0 +1,30 @@
+{
+  "name": "editor-video-redes-sociais",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "doctor": "npm run build && node dist/doctor.js",
+    "transcribe": "npm run build && node dist/transcribe.js",
+    "render": "npm run build && node dist/render.js",
+    "remotion:preview": "remotion render src/remotion/index.tsx MvpPreview Temp/remotion-preview.mp4 --concurrency=1 --disallow-parallel-encoding"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.549",
+    "@types/node": "^22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@remotion/renderer": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "zod": "4.6.7"
+  }
+}
